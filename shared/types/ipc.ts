@@ -1,4 +1,4 @@
-import { Contact, GraphNode, Referral, Reminder } from './entities';
+import { Activity, Contact, GraphNode, Referral, Reminder } from './entities';
 
 export interface IPCSchema {
   'contacts:list': () => Promise<Contact[]>;
@@ -9,4 +9,5 @@ export interface IPCSchema {
   'graph:save': (node: GraphNode) => Promise<GraphNode>;
   'reminders:list': () => Promise<Reminder[]>;
   'reminders:save': (reminder: Reminder) => Promise<Reminder>;
+  'activities:list': (types?: string[]) => Promise<Activity[]>;
 }

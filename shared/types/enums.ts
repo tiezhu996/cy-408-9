@@ -21,3 +21,9 @@ export enum ReminderStatus {
   Done = 'done',
   Ignored = 'ignored'
 }
+
+export enum ActivityType {
+  ContactAdded = 'contact_added',
+  ReferralStatusChanged = 'referral_status_changed',
+  ReminderCompleted = 'reminder_completed'
+}

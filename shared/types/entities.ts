@@ -1,4 +1,4 @@
-import { ReferralStatus, RelationType, ReminderStatus } from './enums';
+import { ActivityType, ReferralStatus, RelationType, ReminderStatus } from './enums';
 
 export interface Contact {
   id: string;
@@ -40,4 +40,14 @@ export interface Reminder {
   content: string;
   remindAt: string;
   status: ReminderStatus;
+}
+
+export interface Activity {
+  id: string;
+  type: ActivityType;
+  timestamp: string;
+  title: string;
+  description: string;
+  relatedId: string;
+  extra?: Record<string, unknown>;
 }

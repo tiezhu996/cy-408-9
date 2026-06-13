@@ -57,3 +57,26 @@ body {
   border-radius: 8px;
   background: #f8fafc;
 }
+
+.activity-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0;
+}
+
+.activity-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.activity-desc {
+  font-size: 13px;
+}
+
+.activity-time {
+  font-size: 12px;
+  margin-top: 2px;
+}

@@ -1,5 +1,6 @@
 import path from 'node:path';
 import { app, BrowserWindow } from 'electron';
+import { registerActivityHandlers } from './handlers/activity';
 import { registerContactHandlers } from './handlers/contact';
 import { registerGraphHandlers } from './handlers/graph';
 import { registerReferralHandlers } from './handlers/referral';
@@ -24,6 +25,7 @@ function createWindow() {
 }
 
 app.whenReady().then(() => {
+  registerActivityHandlers();
   registerContactHandlers();
   registerReferralHandlers();
   registerGraphHandlers();

@@ -1,5 +1,6 @@
 import { Layout, Menu, Typography } from 'antd';
 import { createHashRouter, Navigate, Outlet, useNavigate } from 'react-router-dom';
+import { ActivityFeed } from '../pages/ActivityFeed';
 import { Contacts } from '../pages/Contacts';
 import { ContactDetail } from '../pages/ContactDetail';
 import { Dashboard } from '../pages/Dashboard';
@@ -18,6 +19,7 @@ function AppLayout() {
           onClick={(item) => navigate(item.key)}
           items={[
             { key: '/dashboard', label: '仪表板' },
+            { key: '/activities', label: '全局动态' },
             { key: '/contacts', label: '联系人列表' },
             { key: '/referrals', label: '内推看板' },
             { key: '/graph', label: '人脉图谱' }
@@ -38,6 +40,7 @@ export const router = createHashRouter([
     children: [
       { index: true, element: <Navigate to="/dashboard" replace /> },
       { path: 'dashboard', element: <Dashboard /> },
+      { path: 'activities', element: <ActivityFeed /> },
       { path: 'contacts', element: <Contacts /> },
       { path: 'contacts/:id', element: <ContactDetail /> },
       { path: 'referrals', element: <ReferralBoard /> },
